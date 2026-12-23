@@ -23,26 +23,26 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--fg);
-         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+         font: 500 16px/1.5 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
-  h1 { font-size: 1.6rem; margin: 0 0 2px; }
+  h1 { font-size: 1.7rem; font-weight: 900; margin: 0 0 2px; color: var(--accent); }
   .sub { color: var(--muted); margin: 0 0 18px; }
-  label.field { display: block; font-weight: 600; margin-bottom: 6px; }
+  label.field { display: block; font-weight: 800; margin-bottom: 6px; }
   .row { display: flex; gap: 8px; }
   input[type=text] { flex: 1; min-width: 0; font-size: 1.25rem; padding: 10px 12px;
         border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); }
   input[type=text]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
   button { font: inherit; cursor: pointer; }
-  .go { padding: 10px 16px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-fg); font-weight: 600; }
+  .go { padding: 10px 16px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-fg); font-weight: 800; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
   .chips { align-items: center; }
   .chip { padding: 5px 12px; border: 1px solid var(--line); background: var(--chip); color: var(--fg); border-radius: 999px; }
   .chip.cur { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); font-weight: 600; }
   .chip.arrow { background: transparent; color: var(--accent); font-weight: 600; }
   .chip.arrow:disabled { opacity: .3; cursor: default; }
-  .chiphint { color: var(--muted); font-size: .8rem; margin: 0 0 2px; }
+  .chiphint { color: var(--muted); font-size: .85rem; margin: 0 0 2px; }
   ul.words.mean { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
-  ul.words button .w { font-weight: 600; }
+  ul.words button .w { font-weight: 800; }
   ul.words button .l { color: var(--muted); font-size: .75rem; margin: 0 4px 0 8px; }
   ul.words button .g { color: var(--muted); }
   ul.words button.sel .l, ul.words button.sel .g { color: inherit; opacity: .9; }
@@ -57,7 +57,7 @@
   .opts label { display: flex; gap: 8px; align-items: flex-start; }
   .opts select { font: inherit; padding: 4px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
   .note { background: var(--chip); border-left: 3px solid var(--accent); padding: 8px 12px; border-radius: 6px; font-size: .92rem; margin: 10px 0; }
-  .count { font-weight: 600; margin: 16px 0 8px; }
+  .count { font-weight: 800; margin: 16px 0 8px; }
   ul.words { list-style: none; margin: 0; padding: 0; display: grid;
              grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 12px; }
   ul.words button { width: 100%; text-align: left; padding: 6px 8px; border: 0; background: transparent; color: var(--fg);
@@ -79,6 +79,9 @@
   .home-link { display: inline-block; font-size: .85rem; font-weight: 600; color: var(--muted); text-decoration: none; margin-bottom: 4px; }
   .home-link:hover { text-decoration: underline; }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 <main>
