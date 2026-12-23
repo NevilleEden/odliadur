@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node scripts/write-version.js",
+  "outputDirectory": ".",
+  "headers": [{ "source": "/version.json", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }]
+}

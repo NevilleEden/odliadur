@@ -143,7 +143,7 @@
     The split between the y… and wy… chapters follows rules worked out from the book's chapters and may be wrong for a few words. A list of words that share an ending is not the
     same as a list of words that rhyme in strict-metre poetry, so for the authoritative guide to rhyme, including the rules for <em>wy</em>, <em>y</em>, <em>u</em> and
     <em>i</em>, use the book.</p>
-    <p class="ver">Version 26 Oct 2026, 15:54 (UK time)</p>
+    <p class="ver" id="version"></p>
   </footer>
 </main>
 
@@ -445,6 +445,13 @@
   ['optAccents', 'optVowel', 'optNames', 'optPl', 'optSort', 'optMean'].forEach(function (id) { $(id).addEventListener('change', search); });
   $('more').addEventListener('click', render);
 })();
+</script>
+<script>
+fetch("/version.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
+  if (!v) return;
+  var when = new Date(v.built).toLocaleString("en-GB", { timeZone: "Europe/London", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  document.getElementById("version").textContent = "Fersiwn · Version: " + when + " (UK time)" + (v.commit ? " · " + v.commit : "");
+}).catch(function () {});
 </script>
 </body>
 </html>
