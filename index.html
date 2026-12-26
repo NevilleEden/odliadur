@@ -453,5 +453,6 @@ fetch("/version.json", { cache: "no-cache" }).then(function (r) { return r.ok ? 
   document.getElementById("version").textContent = "Fersiwn · Version: " + when + " (UK time)" + (v.commit ? " · " + v.commit : "");
 }).catch(function () {});
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
